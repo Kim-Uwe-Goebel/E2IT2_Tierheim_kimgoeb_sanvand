@@ -158,6 +158,8 @@ nav a.spenden{
     transition: 0.3s;
 }
 
+/* Roter nav */
+
 nav a.spenden:hover{
     background-color: #84362f;
     color: white;
