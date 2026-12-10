@@ -1,5 +1,11 @@
 /* Hauptseite Allgemeines */
 
+header{
+    position: sticky;
+    top: 0px;
+}
+
+
 h1 {
     color: white;
     background-color: #3f6654;
@@ -461,6 +467,8 @@ li:nth-child(odd){
     }
 }
 
+
+/* Hoch zum Anfang der Seite Button */
 
 .startbutton {
     position: fixed;
