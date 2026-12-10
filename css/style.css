@@ -15,6 +15,7 @@ h1 {
     padding-bottom: 5px;
     padding-left: 10px;
     padding-right: 10px;
+    margin-top: 0;
 }
 
 body{
@@ -131,7 +132,7 @@ a:active{
 /* Buttons */
 
 button{
-    background-color: #f0b397;
+    background-color: #e4dbcb;
     color: #2f3432;
     padding: 10px;
     margin: 5px;
@@ -204,10 +205,10 @@ nav a.spenden:hover{
 /* Listen anpassungen */
 
 ul{
-    padding: 10px 20px;
+    padding: 10px 30px;
     margin-top: 5px;
     margin-left: 5px;
-    background-color: #d9b48f;
+    background-color: #e4dbcb;
     border: 2px solid #2f3432;
     border-radius: 5px;
 }
@@ -221,7 +222,7 @@ li:nth-child(even){
 }
 
 li:nth-child(odd){
-    color: white;
+    color: #536e5f;
 }
 
 .kontakt-link {
