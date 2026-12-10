@@ -1,3 +1,5 @@
+/* Hauptseite Allgemeines */
+
 h1 {
     color: white;
     background-color: #3f6654;
@@ -32,6 +34,35 @@ p{
     margin-left: 5px;
 }
 
+footer{
+    background-color: #3f6654;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 15px;
+}
+
+main {
+    padding: 10px;
+}
+
+section {
+    margin-bottom: 20px;
+}
+
+main a {
+    color: #2f3432;
+    text-decoration: underline;
+}
+
+body{
+    background-color: #f7f4ed;
+    border: 3px solid #2f3432;
+}
+
+
+/* Wir :) */
+
 .namen{
     font-size: larger;
     background-color: #88a47c;
@@ -51,11 +82,25 @@ p{
     margin: 10px;
 }
 
-#erklaertext{
-    color: white;
-    background-color: #3f6654;
-    font-size: medium;
-    font-family: 'cursive';
+.ueber-uns-grid{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    grid-template-areas: "text bilder";
+    gap: 20px;
+}
+
+.ueber-uns-text{
+    grid-area: text;
+}
+
+.ueber-uns-bilder{
+    grid-area: bilder;
+    text-align: center;
+}
+
+.ueber-uns-bilder img {
+    height: 220px;
+    max-width: 100%;
 }
 
 
@@ -104,12 +149,6 @@ button:active{
 }
 
 
-body{
-    background-color: #f7f4ed;
-    border: 3px solid #2f3432;
-}
-
-
 /* Navigation Startseite */
 
 nav {
@@ -123,19 +162,6 @@ nav {
     flex-wrap: wrap;
     gap: 10px;
 }
-
-
-/* nav a {
-    color:#2f3432;
-    padding: 8px;
-    text-decoration: none;
-}
-
-nav a:hover {
-    background-color: #9eaf90;
-    color: white;
-} */
-
 
 nav a {
     color: #2f3432;
@@ -158,6 +184,7 @@ nav a.spenden{
     transition: 0.3s;
 }
 
+
 /* Roter nav */
 
 nav a.spenden:hover{
@@ -166,6 +193,8 @@ nav a.spenden:hover{
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
 }
 
+
+/* Listen anpassungen */
 
 ul{
     padding: 10px 20px;
@@ -188,29 +217,6 @@ li:nth-child(odd){
     color: white;
 }
 
-footer{
-    background-color: #3f6654;
-    color: white;
-    text-align: center;
-    padding: 10px;
-    margin-top: 15px;
-}
-
-main {
-    padding: 10px;
-}
-
-section {
-    margin-bottom: 20px;
-}
-
-
-
-main a {
-    color: #2f3432;
-    text-decoration: underline;
-}
-
 .kontakt-link {
     display: inline-block;
     background-color: #b7c9a8;
@@ -218,43 +224,9 @@ main a {
     margin: 5px;
 }
 
-.unsere-tiere .kontakt-link {
-    color: #2f3432;
-    text-decoration: none;
-    transition: 0.3s;
-}
-
-.unsere-tiere .kontakt-link:hover {
-    background-color: #9eaf90;
-    color: white;
-}
-
-.unsere-tiere .kontakt-link:active {
-    background-color: #b7c9a8;
-}
-
-.ueber-uns-grid{
-    display: grid;
-    grid-template-columns: 2fr 1fr;
-    grid-template-areas: "text bilder";
-    gap: 20px;
-}
-
-.ueber-uns-text{
-    grid-area: text;
-}
-
-.ueber-uns-bilder{
-    grid-area: bilder;
-    text-align: center;
-}
-
-.ueber-uns-bilder img {
-    height: 220px;
-    max-width: 100%;
-}
 
 /* Öffnungszeiten */
+
  .oeffnungszeiten {
     background-color: #f7f4ed;
     padding: 0;
@@ -285,6 +257,7 @@ main a {
 
 
  /* Karte */
+
  .karte {
     position: relative;
     height: 320px;
@@ -365,6 +338,7 @@ main a {
     background-color: #f7f4ed;
 }
 
+
 /* Öffnungszeiten und Standort Nebeneinander */
 
 .standort-grid {
@@ -385,6 +359,9 @@ main a {
 .karte {
     max-width: 100%;
 }
+
+
+/* Smartphone */
 
 @media (max-width: 40em){
 
@@ -440,6 +417,9 @@ main a {
     }
 }
 
+
+/* Tablet */
+
 @media (min-width: 40em) and (max-width: 60em){
 
     h1{
@@ -480,3 +460,40 @@ main a {
         padding: 8px 12px;
     }
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* #erklaertext{
+    color: white;
+    background-color: #3f6654;
+    font-size: medium;
+    font-family: 'cursive';
+} */
