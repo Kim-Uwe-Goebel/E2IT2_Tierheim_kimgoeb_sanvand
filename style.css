@@ -462,10 +462,34 @@ li:nth-child(odd){
 }
 
 
+.startbutton {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #88a47c;
+    color: #2f3432;
+    border-radius: 15px;
+}
 
+.startbutton img {
+    width: 25px;
+    height: 25px;
+}
 
+.startbutton:link {
+    color: #2f3432;
+    text-decoration: none;
+}
 
+.startbutton:hover {
+    background-color: white;
+    color: white;
+}
 
+.startbutton:active {
+    background-color: #b7c9a8;
+    color: white;
+}
 
 
 
