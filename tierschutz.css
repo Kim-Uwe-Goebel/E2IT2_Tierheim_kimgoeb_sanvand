@@ -1,3 +1,5 @@
+/*Allgemeine Texte und Links*/
+
 .tierschutz-helfen h3 {
     color: #3f6654;
     margin-left: 5px;
@@ -12,6 +14,7 @@
     color: #3f6654;
     text-decoration: underline;
 }
+
 .info-link:visited {
     color: #3f6654;
 }
@@ -19,6 +22,7 @@
 .info-link:hover {
     background-color: #b7c9a8;
 }
+
 .Modeaccesoire {
     text-align: center;
     color: #2f3432;
@@ -28,6 +32,8 @@
     background-color: #e5ebdf;
 }
 
+
+/*Tierschutz Info bereich*/
 
 .tierschutz-info {
     display: grid;
@@ -55,6 +61,9 @@
     height: auto;
 }
 
+
+/*Qualzucht Bilder*/
+
 .qualzucht-bilder {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -62,17 +71,19 @@
     gap: 25px;
 }
 
-.bulldogge{
+.bulldogge {
     grid-area: bulldogge;
 }
 
-.dackel{grid-area: dackel;}
+.dackel {
+    grid-area: dackel;
+}
 
-.katze{
+.katze {
     grid-area: katze;
 }
 
-.qualzucht-tier{
+.qualzucht-tier {
     text-align: center;
 }
 
@@ -83,7 +94,11 @@
     object-fit: cover;
 }
 
-/* .helfen-grid {
+
+/*Helfen - Bereich (GRID) Derzeit nicht verwendet*/
+
+/*
+.helfen-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
     grid-template-areas:
@@ -91,16 +106,15 @@
         "ehrenamt patenschaften"
         "verantwortung verantwortung";
     gap: 25px;
-} */
+}
 
-/*
 .helfen-grid > div {
     background-color: #e5ebdf;
     padding: 20px;
     border: 1px solid #b5c8a6;
-} */
+}
 
-/* .adoptieren {
+.adoptieren {
     grid-area: adoptieren;
 }
 
@@ -122,10 +136,11 @@
 
 .helfen-bild {
     grid-area: bild;
-} */
+}
+*/
 
 
-/* Flexbox*/
+/*Helfen - Bereich (FLEXBOX)Aktuell verwendet*/
 
 .helfen-flex {
     display: flex;
@@ -143,11 +158,12 @@
     flex: 1 1 300px;
     text-align: center;
 }
- 
+
 .helfen-flex h3 {
     text-align: center;
     margin-left: 0;
 }
+
 
 /* Responsives Design Tablet */
 
@@ -198,4 +214,3 @@
         flex: 1 1 auto;
     }
 }
-
