@@ -15,6 +15,7 @@ h1 {
     padding-bottom: 5px;
     padding-left: 10px;
     padding-right: 10px;
+    margin-top: 0;
 }
 
 body{
@@ -26,7 +27,8 @@ h2{
     background-color: #b7c9a8;
     font-size: large;
     margin-left: 3px;
-    padding-left: 5px;
+    padding-left: 10px;
+    border-radius: 5px;
 }
 
 h4{
@@ -67,9 +69,27 @@ body{
     border: 3px solid #2f3432;
 }
 
+/* Einleitung mit Logo */
+.willkommensbereich {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap;
+}
 
+.willkommenstext {
+    flex: 1;
+    min-width: 250px;
+}
+
+.Vereinslogo {
+    width: 290px;
+    max-width: 100%;
+    height: 250px;
+    margin-right: 60px;
+}
 /* Wir :) */
-
 .namen{
     font-size: larger;
     background-color: #88a47c;
@@ -131,7 +151,7 @@ a:active{
 /* Buttons */
 
 button{
-    background-color: #f0b397;
+    background-color: #e4dbcb;
     color: #2f3432;
     padding: 10px;
     margin: 5px;
@@ -200,14 +220,42 @@ nav a.spenden:hover{
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
 }
 
+/* Home nav */
+nav {
+    position: relative;
+}
+nav .home-button {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: #245b43;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 6px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav .home-button {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.home-icon {
+    width: 22px;
+    height: 22px;
+}
+
 
 /* Listen anpassungen */
 
 ul{
-    padding: 10px 20px;
+    padding: 10px 30px;
     margin-top: 5px;
     margin-left: 5px;
-    background-color: #d9b48f;
+    background-color: #e4dbcb;
     border: 2px solid #2f3432;
     border-radius: 5px;
 }
@@ -221,7 +269,7 @@ li:nth-child(even){
 }
 
 li:nth-child(odd){
-    color: white;
+    color: #536e5f;
 }
 
 .kontakt-link {
