@@ -293,6 +293,7 @@ gemeinsam:
 - Responsives Design überarbeitet
 - Formular auf Spenden.html zugänglicher gemacht
 - Allgemeine überarbeitungen
+- Farben geändert
 
 ## Woche 11: 07.12. - 13.12.2026
 
@@ -301,7 +302,9 @@ gemeinsam:
 - Positionen (Sticky) hinzugefügt 
 - Positionen (absolute) überarbeitet (Karte auf der Index seite) 
 - Farbliche Anpassungen
-- Hauptseite verschönert 
-- Logo hinzugefügt 
+- Home Button hinzugefügt 
+- ICON hinzugefügt
+- Logo auf der startseite hinzufgefügt 
+- CSS Ordner erstellt 
 - URL überarbeitet
 - README ergänzt
