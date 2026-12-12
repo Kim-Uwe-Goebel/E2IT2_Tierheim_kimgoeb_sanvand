@@ -231,7 +231,7 @@ Sanne:
   - 2 leere Seiten ergänzen
   - andere Tierheim-Seiten als Inspo nehmen, was gehört noch dazu?
 
-## Woche 6:
+## Woche 6: 02.11. - 08.11.2026
 
 gemeinsam:
 - Grid auf index.html eingebaut
@@ -247,7 +247,7 @@ Kim:
 Sanne:
 - Grid auf der Tierschutz&Qualzucht-Seite hinzugefügt
 
-## Woche 7:
+## Woche 7: 09.11. - 15.11.2026
 
 gemeinsam: 
 - Flexbox bei "nav" hinzugefügt
@@ -260,7 +260,7 @@ Kim:
 Sanne:
 - Flexbox auf der Tierschutz&Qualzucht-Seite hinzugefügt
 
-## Woche 8:
+## Woche 8: 16.11. - 22.11.2026
 
 gemeinsam:
 - Responsives design auf Index eingebaut
@@ -278,10 +278,30 @@ Sanne:
 - Interesse an einem Tier - Seite ergänzt
 - transition und transform in README erklärt
 
-## Woche 9: 
+## Woche 9: 23.11. - 29.11.2026
 
 gemeinsam: 
 - Neuer Button auf den Navs ergänzt
 - Neue Seite Spenden.html hinzugefügt 
 - Gestaltung der Spenden Seite
 - Formular auf Spenden.html hinzugefügt
+
+## Woche 10: 30.11. - 06.12.2026
+
+gemeinsam: 
+- Barrierefreiheit verbessert
+- Responsives Design überarbeitet
+- Formular auf Spenden.html zugänglicher gemacht
+- Allgemeine überarbeitungen
+
+## Woche 11: 07.12. - 13.12.2026
+
+gemeinsam:
+- Positionen (fixed) hinzugefügt
+- Positionen (Sticky) hinzugefügt 
+- Positionen (absolute) überarbeitet (Karte auf der Index seite) 
+- Farbliche Anpassungen
+- Hauptseite verschönert 
+- Logo hinzugefügt 
+- URL überarbeitet
+- README ergänzt
