@@ -516,6 +516,15 @@ li:nth-child(odd){
     }
 }
 
+@media screen and (max-width: 1800px) {
+    nav .home-button {
+        position: static;
+        transform: none;
+        align-self: flex-start;
+        width: fit-content;
+    }
+    
+}
 
 /* Hoch zum Anfang der Seite Button */
 
