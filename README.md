@@ -7,19 +7,21 @@ Außerdem soll sie auch viele Informationen zu Tierhaltung enthalten und über R
 
 ## Seiten und Funktionen
 - "Startseite" (index.html) Vorstellung des Tierheims mit ersten Bildern
-- "Unsere Tiere" mit Bildern der Tiere und einer Liste/Tabelle der wichtigen Daten
-- "Interessiert" mit einem Formular zur Kontaktaufnahme
+- "Unsere Tiere" mit Bildern und Vorstellung der Tierarten und einer Liste/Tabelle der wichtigen Daten
 - "Welches Tier passt zu mir?" mit einem interaktiven Matching-System
-- "Tierschutz und Qualzucht" mit wichtigen Informationen (vielleicht noch ein Formular zum Mitglied werden?)
+- "Interesse" mit der Tiervorstellung und einem Formular zur Kontaktaufnahme
+- "Tierschutz und Qualzucht" mit wichtigen Informationen
+- "Spenden für Tierheime in der Nähe"  mit einem Spendenformular mit Auswhlfeldern
 
 ## Aufteilung der Seiten
 - Startseite: Kim & Sanne
 - UnsereTiere: Kim
-- Welches Tier passt zu mir:
-- Interessiert:
+- Welches Tier passt zu mir: gemeinsam
+- Interesse: Sanne
 - Informationen zu Tierschutz und Qualzucht: Sanne
+- Spenden: Kim
 
-## Geplante Features
+## Geplante Features/Brainstorming zu Beginn
 - Grundstruktur Hauptseite
 - Erste Tiere anlegen
 - Ideen für die Gestaltung Sammeln
@@ -297,14 +299,25 @@ gemeinsam:
 
 ## Woche 11: 07.12. - 13.12.2026
 
-gemeinsam:
+Kim:
 - Positionen (fixed) hinzugefügt
-- Positionen (Sticky) hinzugefügt 
 - Positionen (absolute) überarbeitet (Karte auf der Index seite) 
-- Farbliche Anpassungen
+- Logo auf der startseite hinzufgefügt 
+- README ergänzt
+
+Sanne:
+- Positionen (Sticky) hinzugefügt 
 - Home Button hinzugefügt 
 - ICON hinzugefügt
-- Logo auf der startseite hinzufgefügt 
 - CSS Ordner erstellt 
-- URL überarbeitet
-- README ergänzt
+- Farbliche Anpassungen
+
+## Woche 12: 14.12. - 20.12.2026
+
+Kim:
+- Bug mit Startseite-Button gefixt
+
+Sanne:
+- Style grundlegend verbessert
+- Karte verbessert
+- Tabelle und Formular auf Interesse-Seite hinzugefügt
