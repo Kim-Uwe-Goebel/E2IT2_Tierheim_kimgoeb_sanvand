@@ -1,3 +1,34 @@
+/* Finde deinen passenden tierischen Begleiter */
+
+.tierberater-einleitung {
+    text-align: center;
+    padding: 30px;
+    background-color: #e5ebdf;
+    border-radius: 10px;
+    margin-bottom: 35px;
+}
+
+.tierberater-einleitung h2 {
+    color: #3f6654;
+    margin-bottom: 15px;
+}
+
+.tierberater-einleitung p {
+    line-height: 1.7;
+}
+
+main section {
+    margin-bottom: 40px;
+}
+
+.tierkarte img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    border-radius: 8px;
+    margin-bottom: 15px;
+} 
+ 
  /* Tierberater */
 
 .fragebogen details {
@@ -29,6 +60,10 @@
     line-height: 1.6;
 }
 
+.fragebogen h2 {
+    font-size: 25px;
+}
+
 
 /* Tierkarten - Mögliche Ergebnisse */
 
@@ -56,6 +91,9 @@
     background-color: #d5e2cd;
 }
 
+.bild {
+    border-radius: 100px;
+}
 
 /* Wichtiger Hinweis */
 
@@ -105,36 +143,4 @@
     .fragebogen details {
         padding: 15px;
     }
-}
-
-
-/* Finde deinen passenden tierischen Begleiter */
-
-.tierberater-einleitung {
-    text-align: center;
-    padding: 30px;
-    background-color: #e5ebdf;
-    border-radius: 10px;
-    margin-bottom: 35px;
-}
-
-.tierberater-einleitung h2 {
-    color: #3f6654;
-    margin-bottom: 15px;
-}
-
-.tierberater-einleitung p {
-    line-height: 1.7;
-}
-
-main section {
-    margin-bottom: 40px;
-}
-
-.tierkarte img {
-    width: 100%;
-    height: 220px;
-    object-fit: contain;
-    border-radius: 8px;
-    margin-bottom: 15px;
 }

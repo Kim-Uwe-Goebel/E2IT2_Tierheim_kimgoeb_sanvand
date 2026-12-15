@@ -71,7 +71,6 @@
 }
 
 .tierkarte p {
-    font-family: 'Times New Roman';
     font-size: large;
     line-height: 1.5;
 }
@@ -91,8 +90,7 @@
 }
 
 .tierkarte h3 {
-    background-color: #88a47c;
-    font-family: 'Times New Roman';
+    background-color: #88a47c; 
     text-align: center;
     padding: 5px;
 }
