@@ -1,5 +1,4 @@
 /*Allgemeine Texte und Links*/
-
 .tierschutz-helfen h3 {
     color: #3f6654;
     margin-left: 5px;
@@ -32,9 +31,7 @@
     background-color: #e5ebdf;
 }
 
-
 /*Tierschutz Info bereich*/
-
 .tierschutz-info {
     display: grid;
     grid-template-columns: 2fr 1fr;
@@ -63,7 +60,6 @@
 
 
 /*Qualzucht Bilder*/
-
 .qualzucht-bilder {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -139,9 +135,7 @@
 }
 */
 
-
 /*Helfen - Bereich (FLEXBOX)Aktuell verwendet*/
-
 .helfen-flex {
     display: flex;
     flex-wrap: wrap;
@@ -153,10 +147,12 @@
 .helfen-flex > div {
     background-color: #e5ebdf;
     border: 1px solid #b5c8a6;
+    border-top: 3px solid #b5c8a6;
     border-radius: 10px;
     padding: 25px;
     flex: 1 1 300px;
     text-align: center;
+    box-shadow: 0 4px 16px rgba(47, 52, 50, 0.10);
 }
 
 .helfen-flex h3 {
@@ -164,9 +160,7 @@
     margin-left: 0;
 }
 
-
 /* Responsives Design Tablet */
-
 @media (min-width: 40em) and (max-width: 60em) {
 
     .tierschutz-info {
@@ -185,9 +179,7 @@
     }
 }
 
-
 /* Responsives Design Smartphone */
-
 @media (max-width: 40em) {
 
     .tierschutz-info {

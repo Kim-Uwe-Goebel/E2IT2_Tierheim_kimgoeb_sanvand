@@ -22,7 +22,6 @@ body{
 }
 
 /* Texte, Links und Listen */
-
 h2 {
     margin: 0 0 16px;
     padding-left: 14px;
@@ -40,7 +39,7 @@ h4{
 }
 
 p {
-    font-family: sans-serif;
+    font-family: "Segoe UI", Arial, sans-serif;
     margin-left: 5px;
 }
 
@@ -154,7 +153,6 @@ main a {
 }
 
 /* Buttons */
-
 button{
     background-color: #e4dbcb;
     color: #2f3432;
@@ -194,7 +192,6 @@ button:active{
 }
 
 /* Navigation Startseite */
-
 nav {
     position: sticky;
     top: 0;
@@ -238,8 +235,33 @@ nav a.spenden:hover {
     color: #ffffff;
 }
 
-/* Home nav */
+/* Zurück zur Startseite Button */
+.zurück {
+    background-color: none;
+    text-align: center;
+    margin-bottom: 30px;
+}
 
+.zurück a {
+    padding: 8px 16px;
+    background-color: #ffffff;
+    border: 2px solid #3f6654;
+    border-radius: 999px;
+    color: #2f3432;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.zurück a:hover {
+    background-color: #e5ebdf;
+    color: #2c4a3b;
+}
+
+.zurück a:active {
+    background-color: #3f6654;
+}
+/* Home nav */
 nav .home-button {
     display: flex;
     align-items: center;
@@ -258,9 +280,7 @@ nav .home-button:hover {
     height: auto;
 }
 
-
 /* Listen anpassungen */
-
 ul{
     padding: 10px 40px;
     margin-top: 5px;
@@ -289,16 +309,14 @@ li:nth-child(odd){
     margin: 5px;
 }
 
-
 /* Öffnungszeiten */
-
  .oeffnungszeiten {
     background-color: #f7f4ed;
     padding: 0;
  }
 
  .oeffnungszeiten details {
-    background-color: #e5e5e5;
+    background-color: #ffffff;
     border: 2px solid #b7c9a8;
     border-radius: 10px;
     padding: 15px;
@@ -306,8 +324,9 @@ li:nth-child(odd){
  }
 
  .oeffnungszeiten summary {
-    background-color: #b7c9a8;
-    padding: 10px;
+    background-color: #e4ebd9;
+    border-radius: 18px;
+    padding: 13px;
     font-size: large;
     cursor: pointer;
  }
@@ -320,9 +339,7 @@ li:nth-child(odd){
     background-color: #88a47c;
  }
 
-
  /* Karte */
-
  .karte {
     position: relative;
     height: 320px;
@@ -431,9 +448,7 @@ li:nth-child(odd){
     background-color: #f7f4ed;
 }
 
-
 /* Öffnungszeiten und Standort Nebeneinander */
-
 .standort-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -453,9 +468,34 @@ li:nth-child(odd){
     max-width: 100%;
 }
 
+/* Hoch zum Anfang der Seite Button */
+.startbutton {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #88a47c;
+    padding: 10px;
+    border: 2px solid #2f3432;
+    border-radius: 15px;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.startbutton img {
+    width: 25px;
+    height: 25px;
+    display: block;
+}
+
+.startbutton:hover {
+    background-color: white;
+}
+
+.startbutton:active {
+    background-color: #b7c9a8;
+}
 
 /* Smartphone */
-
 @media (max-width: 40em){
 
     h1{
@@ -510,9 +550,7 @@ li:nth-child(odd){
     }
 }
 
-
 /* Tablet */
-
 @media (min-width: 40em) and (max-width: 60em){
 
     h1{
@@ -564,35 +602,6 @@ li:nth-child(odd){
     
 }
 
-/* Hoch zum Anfang der Seite Button */
-
-.startbutton {
-    position: fixed;
-    bottom: 20px;
-    right: 20px;
-    background-color: #88a47c;
-    padding: 10px;
-    border: 2px solid #2f3432;
-    border-radius: 15px;
-    display: inline-block;
-    cursor: pointer;
-}
-
-.startbutton img {
-    width: 25px;
-    height: 25px;
-    display: block;
-}
-
-.startbutton:hover {
-    background-color: white;
-}
-
-.startbutton:active {
-    background-color: #b7c9a8;
-}
-
-
 /* Alles veränderte, was rausgeflogen ist:
 
 h1 {
@@ -615,22 +624,6 @@ h1 {
     font-size: 1.7rem;
     line-height: 1.3;
 } */
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 /* #erklaertext{
     color: white;

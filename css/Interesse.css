@@ -229,6 +229,7 @@ textarea {
     background-color: #ffffff;
     color: #2f3432;
     font: inherit;
+    box-sizing: border-box;
 }
 
 input:focus,
