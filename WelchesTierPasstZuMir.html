@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="de">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,6 +9,7 @@
     <link rel="icon" href="images/favicon.png" type="image/png">
     <title>WelchesTierPasstZuMir</title>
 </head>
+
 <body>
     <div id="start"></div>
     <header>
@@ -15,9 +17,9 @@
     </header>
     <nav>
         <a href="index.html" class="home-button">
-                <img src="images/HomeIcon.png" alt="" class="home-icon">
-                Startseite
-        </a>       
+            <img src="images/HomeIcon.png" alt="" class="home-icon">
+            Startseite
+        </a>
         <a href="UnsereTiere.html">Unsere Tiere</a>
         <a href="WelchesTierPasstZuMir.html" class="aktiv">Welches Tier passt zu mir?</a>
         <a href="Interessiert.html"> Interesse an einem Tier</a>
@@ -27,128 +29,193 @@
 
     <main>
 
-    <section class="tierberater-einleitung">
-        <p class="unter-ueberschrift">Finde deinen passenden tierischen Begleiter!</p>
+        <section class="tierberater-einleitung">
+            <p class="unter-ueberschrift">Finde deinen passenden tierischen Begleiter!</p>
 
-        <p>
-            Nicht jedes Tier passt zu jedem Menschen. Überlege dir,
-            wie viel Zeit, Platz und Verantwortung du übernehmen kannst.
-            Die folgenden Fragen helfen dir dabei, ein passendes Tier zu finden.
-        </p>
-    </section>
-
-    <section class="fragebogen">
-
-        <h2>Tierberater</h2>
-
-        <details>
-            <summary>Ich habe täglich mehrere Stunden Zeit für mein Haustier.</summary>
             <p>
-                Dann könnte ein Hund eine gute Wahl für dich sein.
-                Hunde benötigen viel Aufmerksamkeit, Bewegung und Beschäftigung.
+                Nicht jedes Tier passt zu jedem Menschen. Überlege dir,
+                wie viel Zeit, Platz und Verantwortung du übernehmen kannst.
+                Die folgenden Fragen helfen dir dabei, ein passendes Tier zu finden.
             </p>
-        </details>
+        </section>
 
-        <details>
-            <summary>Ich wünsche mir ein eher selbstständiges Tier.</summary>
-            <p>
-                Katzen sind oft unabhängiger als Hunde und können sich zeitweise selbst beschäftigen.
-            </p>
-        </details>
-
-        <details>
-            <summary>Ich habe nur begrenzt Platz zur Verfügung.</summary>
-            <p>
-                Für kleinere Wohnungen können Vögel eine geeignete Möglichkeit sein,
-                sofern ihre Bedürfnisse erfüllt werden.
-            </p>
-        </details>
-
-        <details>
-            <summary>Ich möchte viel mit meinem Tier spielen und aktiv sein.</summary>
-            <p>
-                Hunde freuen sich über Spaziergänge, Training und gemeinsame Aktivitäten.
-            </p>
-        </details>
-
-        <details>
-            <summary>Ich suche eher einen ruhigen Begleiter.</summary>
-            <p>
-                Katzen verbringen gerne Zeit mit ihren Menschen, genießen aber auch ihre Ruhephasen.
-            </p>
-        </details>
-
-    </section>
-    <br>
-    <hr>
-    <br>
-    <section>
-
-        <h2>Mögliche Ergebnisse</h2>
-
-        <div class="tierkarten">
-
-            <article class="tierkarte">
-                <div class="bild">
-                    <img src="images/Goldi.jpg" alt="Golden Retriever">
+        <!-- Tierberater-Quiz -->
+        <div class="quiz">
+            <h2>Dein Haustier-Quiz</h2>
+            <p>Beantworte die folgenden Fragen.</p>
+            <form>
+                <div class="quiz-fragen">
+                    <!-- Frage 1: Zeit -->
+                    <div class="feld">
+                        <label for="quiz-zeit">
+                            Wie viel Zeit hast du täglich für dein Tier?
+                        </label>
+                        <select id="quiz-zeit" name="zeit" required>
+                            <option value="" disabled selected>Bitte auswählen</option>
+                            <option value="wenig">1 bis 2 Stunden</option>
+                            <option value="mittel">2 bis 5 Stunden</option>
+                            <option value="viel">Mehr als 5 Stunden</option>
+                        </select>
+                    </div>
+                    <!-- Frage 2: Wohnsituation -->
+                    <div class="feld">
+                        <label for="quiz-wohnen">
+                            Wie ist deine Wohnsituation?
+                        </label>
+                        <select id="quiz-wohnen" name="wohnen" required>
+                            <option value="" disabled selected>Bitte auswählen</option>
+                            <option value="klein">Kleine Wohnung</option>
+                            <option value="gross">Große Wohnung</option>
+                            <option value="haus">Haus mit Garten</option>
+                        </select>
+                    </div>
+                    <!-- Frage 3: Aktivität -->
+                    <div class="feld">
+                        <label for="quiz-aktivitaet">
+                            Wie aktiv bist du in deinem Alltag?
+                        </label>
+                        <select id="quiz-aktivitaet" name="aktivitaet" required>
+                            <option value="" disabled selected>Bitte auswählen</option>
+                            <option value="ruhig">Eher ruhig</option>
+                            <option value="mittel">Mäßig aktiv</option>
+                            <option value="aktiv">Sehr aktiv</option>
+                        </select>
+                    </div>
+                    <!-- Frage 4: Erwartungen -->
+                    <div class="feld">
+                        <label for="quiz-erwartung">
+                            Was wünschst du dir von deinem Haustier?
+                        </label>
+                        <select id="quiz-erwartung" name="erwartung" required>
+                            <option value="" disabled selected>Bitte auswählen</option>
+                            <option value="aktivitaeten">Gemeinsame Aktivitäten</option>
+                            <option value="gesellschaft">Gesellschaft und Nähe</option>
+                            <option value="beobachten">Beobachten und Beschäftigen</option>
+                        </select>
+                    </div>
                 </div>
-                <h3>Hund</h3>
-                <p>
-                    Du hast viel Zeit, bist gerne aktiv und möchtest
-                    eine enge Bindung zu deinem Haustier aufbauen.
-                </p>
-            </article>
-
-            <article class="tierkarte">
-                <div class="bild">
-                    <img src="images/Katzi.jpg" alt="Katze">
+                <!-- Ergebnisbutton -->
+                <div class="quiz-buttons">
+                    <button type="submit">Ergebnis anzeigen</button>
                 </div>
-                <h3>Katze</h3>
-                <p>
-                    Du suchst einen treuen Begleiter,
-                    der sowohl Gesellschaft als auch Freiraum schätzt.
-                </p>
-            </article>
-
-            <article class="tierkarte">
-                <div class="bild">
-                    <img src="images/Vogeli.jpg" alt="Vogel">
-                </div>
-                <h3>Vogel</h3>
-                <p>
-                    Du verfügst über weniger Platz und möchtest
-                    dennoch einem Tier ein schönes Zuhause bieten.
-                </p>
-            </article>
-
+            </form>
         </div>
 
-    </section>
 
-    <section class="wichtiger-hinweis">
 
-        <p class="unter-ueberschrift">Wichtiger Hinweis</p>
 
-        <p>
-            Dieses kleine Quiz dient nur als Orientierung. Informiere dich
-            immer ausführlich über die Bedürfnisse eines Tieres, bevor du
-            eine Entscheidung triffst. Ein Haustier bedeutet Verantwortung
-            für viele Jahre.
-        </p>
+        <!-- <section class="fragebogen">
 
-    </section>
+            <h2>Tierberater</h2>
 
-</main>
+            <details>
+                <summary>Ich habe täglich mehrere Stunden Zeit für mein Haustier.</summary>
+                <p>
+                    Dann könnte ein Hund eine gute Wahl für dich sein.
+                    Hunde benötigen viel Aufmerksamkeit, Bewegung und Beschäftigung.
+                </p>
+            </details>
 
-    <div class="zurück">    
+            <details>
+                <summary>Ich wünsche mir ein eher selbstständiges Tier.</summary>
+                <p>
+                    Katzen sind oft unabhängiger als Hunde und können sich zeitweise selbst beschäftigen.
+                </p>
+            </details>
+
+            <details>
+                <summary>Ich habe nur begrenzt Platz zur Verfügung.</summary>
+                <p>
+                    Für kleinere Wohnungen können Vögel eine geeignete Möglichkeit sein,
+                    sofern ihre Bedürfnisse erfüllt werden.
+                </p>
+            </details>
+
+            <details>
+                <summary>Ich möchte viel mit meinem Tier spielen und aktiv sein.</summary>
+                <p>
+                    Hunde freuen sich über Spaziergänge, Training und gemeinsame Aktivitäten.
+                </p>
+            </details>
+
+            <details>
+                <summary>Ich suche eher einen ruhigen Begleiter.</summary>
+                <p>
+                    Katzen verbringen gerne Zeit mit ihren Menschen, genießen aber auch ihre Ruhephasen.
+                </p>
+            </details>
+
+        </section>
+        <br>
+        <hr>-->
+        <br>
+        <section>
+
+            <h2>Mögliche Ergebnisse</h2>
+
+            <div class="tierkarten">
+
+                <article class="tierkarte">
+                    <div class="bild">
+                        <img src="images/Goldi.jpg" alt="Golden Retriever">
+                    </div>
+                    <h3>Hund</h3>
+                    <p>
+                        Du hast viel Zeit, bist gerne aktiv und möchtest
+                        eine enge Bindung zu deinem Haustier aufbauen.
+                    </p>
+                </article>
+
+                <article class="tierkarte">
+                    <div class="bild">
+                        <img src="images/Katzi.jpg" alt="Katze">
+                    </div>
+                    <h3>Katze</h3>
+                    <p>
+                        Du suchst einen treuen Begleiter,
+                        der sowohl Gesellschaft als auch Freiraum schätzt.
+                    </p>
+                </article>
+
+                <article class="tierkarte">
+                    <div class="bild">
+                        <img src="images/Vogeli.jpg" alt="Vogel">
+                    </div>
+                    <h3>Vogel</h3>
+                    <p>
+                        Du verfügst über weniger Platz und möchtest
+                        dennoch einem Tier ein schönes Zuhause bieten.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="wichtiger-hinweis">
+
+            <p class="unter-ueberschrift">Wichtiger Hinweis</p>
+
+            <p>
+                Dieses Quiz dient nur als Orientierung. Informiere dich
+                immer ausführlich über die Bedürfnisse eines Tieres, bevor du
+                eine Entscheidung triffst. Ein Haustier bedeutet Verantwortung
+                für viele Jahre.
+            </p>
+
+        </section>
+
+    </main>
+
+    <div class="zurück">
         <p><a href="index.html">zurück zur Startseite</a></p>
     </div>
 
     <a href="#start" class="startbutton">
-            <img src="images/pfeil.png" alt="Pfeil nach oben">
+        <img src="images/pfeil.png" alt="Pfeil nach oben">
     </a>
     <footer>
-            <p>2026 Tierheim Sankim | Datenschutz | Impressum</p>
+        <p>2026 Tierheim Sankim | Datenschutz | Impressum</p>
     </footer>
 </body>
 

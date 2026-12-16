@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="de">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,6 +9,7 @@
     <link rel="icon" href="images/favicon.png" type="image/png">
     <title>interessiert</title>
 </head>
+
 <body>
     <div id="start"></div>
     <header>
@@ -17,7 +19,7 @@
         <a href="index.html" class="home-button">
             <img src="images/HomeIcon.png" alt="" class="home-icon">
             Startseite
-        </a>      
+        </a>
         <a href="UnsereTiere.html">Unsere Tiere</a>
         <a href="WelchesTierPasstZuMir.html">Welches Tier passt zu mir?</a>
         <a href="Interessiert.html" class="aktiv"> Interesse an einem Tier</a>
@@ -29,10 +31,10 @@
         <section class="vermittlung">
             <h2>Unsere Tiere suchen ein Zuhause</h2>
             <p>
-            Du möchtest einem Tier ein liebevolles Zuhause schenken?
-            Dann bist du bei uns genau richtig!
-            Hier stellen wir dir unsere tierischen
-            Bewohner vor.  
+                Du möchtest einem Tier ein liebevolles Zuhause schenken?
+                Dann bist du bei uns genau richtig!
+                Hier stellen wir dir unsere tierischen
+                Bewohner vor.
             </p>
 
             <div class="vermittlung-grid">
@@ -86,7 +88,7 @@
                             braucht Flocke Spezialfutter.
                         </p>
                     </details>
-                </div>                
+                </div>
 
             </div>
 
@@ -130,7 +132,7 @@
                     </tbody>
                 </table>
             </div>
-        </section>        
+        </section>
         <br>
         <hr>
         <section class="vermittlungsablauf">
@@ -173,62 +175,64 @@
                 <p>Dann schreib uns! Wir freuen uns darauf, dich kennenzulernen!</p>
             </div>
 
-                <form action="mailto:kontakt@tierheim-sankim.de" method="post" enctype="text/plain">
+            <form action="mailto:kontakt@tierheim-sankim.de" method="post" enctype="text/plain">
 
-                    <div class="feld">
-                        <label for="kontakt-name">Dein Name</label>
-                        <input type="text" id="kontakt-name" name="name" required placeholder="z. B. Lena Beispiel">
-                    </div>
+                <div class="feld">
+                    <label for="kontakt-name">Dein Name</label>
+                    <input type="text" id="kontakt-name" name="name" required placeholder="z. B. Lena Beispiel">
+                </div>
 
-                    <div class="feld">
-                        <label for="kontakt-email">E-Mail-Adresse</label>
-                        <input type="email" id="kontakt-email" name="email" required placeholder="name@beispiel.de">
-                    </div>
+                <div class="feld">
+                    <label for="kontakt-email">E-Mail-Adresse</label>
+                    <input type="email" id="kontakt-email" name="email" required placeholder="name@beispiel.de">
+                </div>
 
-                    <div class="feld">
-                        <label for="kontakt-telefon">Telefon (freiwillig)</label>
-                        <input type="tel" id="kontakt-telefon" name="telefon" placeholder="07907 123456">
-                    </div>
+                <div class="feld">
+                    <label for="kontakt-telefon">Telefon (freiwillig)</label>
+                    <input type="tel" id="kontakt-telefon" name="telefon" placeholder="07907 123456">
+                </div>
 
-                    <div class="feld">
-                        <label for="kontakt-tier">Für welches Tier interessierst du dich?</label>
-                        <select id="kontakt-tier" name="wunschtier">
-                            <option value="unentschlossen">Noch unentschlossen</option>
-                            <option value="Balu">Balu (Hund)</option>
-                            <option value="Mila">Mila (Katze)</option>
-                            <option value="Flocke">Flocke (Kaninchen)</option>
-                        </select>
-                    </div>
+                <div class="feld">
+                    <label for="kontakt-tier">Für welches Tier interessierst du dich?</label>
+                    <select id="kontakt-tier" name="wunschtier">
+                        <option value="unentschlossen">Noch unentschlossen</option>
+                        <option value="Balu">Balu (Hund)</option>
+                        <option value="Mila">Mila (Katze)</option>
+                        <option value="Flocke">Flocke (Kaninchen)</option>
+                    </select>
+                </div>
 
-                    <div class="feld">
-                        <label for="kontakt-termin">Wunschtermin zum Kennenlernen</label>
-                        <input type="date" id="kontakt-termin" name="termin">
-                    </div>
+                <div class="feld">
+                    <label for="kontakt-termin">Wunschtermin zum Kennenlernen</label>
+                    <input type="date" id="kontakt-termin" name="termin">
+                </div>
 
-                    <div class="feld">
-                        <label for="kontakt-nachricht">Deine Nachricht</label>
-                        <textarea id="kontakt-nachricht" name="nachricht" rows="4" placeholder="Erzähl uns kurz von dir und deinem Zuhause."></textarea>
-                    </div>
+                <div class="feld">
+                    <label for="kontakt-nachricht">Deine Nachricht</label>
+                    <textarea id="kontakt-nachricht" name="nachricht" rows="4"
+                        placeholder="Erzähl uns kurz von dir und deinem Zuhause."></textarea>
+                </div>
 
-                    <div class="feld-checkbox">
-                        <input type="checkbox" id="kontakt-datenschutz" name="datenschutz" required>
-                        <label for="kontakt-datenschutz">Ich bin damit einverstanden, dass meine Angaben zur Kontaktaufnahme verwendet werden.</label>
-                    </div>
+                <div class="feld-checkbox">
+                    <input type="checkbox" id="kontakt-datenschutz" name="datenschutz" required>
+                    <label for="kontakt-datenschutz">Ich bin damit einverstanden, dass meine Angaben zur Kontaktaufnahme
+                        verwendet werden.</label>
+                </div>
 
-                    <button type="submit">Nachricht senden</button>
-                </form>
+                <button type="submit">Nachricht senden</button>
+            </form>
 
         </section>
     </main>
 
-    <div class="zurück">    
+    <div class="zurück">
         <p><a href="index.html">zurück zur Startseite</a></p>
     </div>
     <a href="#start" class="startbutton">
-            <img src="images/pfeil.png" alt="Pfeil nach oben">
+        <img src="images/pfeil.png" alt="Pfeil nach oben">
     </a>
     <footer>
-            <p>2026 Tierheim Sankim | Datenschutz | Impressum</p>
+        <p>2026 Tierheim Sankim | Datenschutz | Impressum</p>
     </footer>
 </body>
 
