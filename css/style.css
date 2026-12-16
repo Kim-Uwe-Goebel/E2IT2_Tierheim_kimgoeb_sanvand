@@ -351,7 +351,7 @@ li:nth-child(odd) {
     position: relative;
     height: 320px;
     background-color: #e4ebd9;
-    border: 3px solid #b7c9a8;
+    border: 2px solid #b7c9a8;
     border-radius: 10px;
     overflow: hidden;
     max-width: 750px;
