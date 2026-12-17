@@ -98,53 +98,66 @@ main section {
     background-color: #426b50;
 }
 
-.tierkarte img {
+/* Quiz-Ergebnis */
+#quiz-ergebnis {
+    background-color: #e5ebdf;
+    border: 1px solid #3f6654;
+    border-radius: 12px;
+    padding: 30px;
+    margin-top: 30px;
+}
+
+.ergebnis-ueberschrift {
+    text-align: center;
+    color: #3f6654;
+    font-size: 18px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #3f6654;
+}
+
+/* Anordnung von Bild und Text */
+.ergebnis-inhalt {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-top: 25px;
+}
+
+/* Tierbild */
+#ergebnis-bild {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Beschreibung */
+.ergebnis-beschreibung {
+    flex: 1;
+}
+
+#ergebnis-titel {
+    color: #204b38;
+    font-size: 24px;
+    text-align: left;
+}
+
+#ergebnis-text {
+    color: #2f3432;
+    text-align: left;
+    line-height: 1.6;
+}
+
+
+/* .tierkarte img {
     width: 100%;
     height: 220px;
     object-fit: contain;
     border-radius: 8px;
     margin-bottom: 15px;
-}
+} */
 
-/*
-/* Tierberater */
-
-/* .fragebogen details {
-    background-color: #f7f4ed;
-    border: 2px solid #b7c9a8;
-    border-radius: 10px;
-    padding: 18px;
-    margin: 15px 0;
-}
-
-.fragebogen summary {
-    cursor: pointer;
-    font-weight: bold;
-    color: #3f6654;
-    padding: 5px;
-}
-
-.fragebogen details:hover {
-    border-color: #3f6654;
-    background-color: #e5ebdf;
-}
-
-.fragebogen details[open] {
-    background-color: #e5ebdf;
-}
-
-.fragebogen details p {
-    margin-top: 15px;
-    line-height: 1.6;
-}
-
-.fragebogen h2 {
-    font-size: 25px;
-}
-
-
-/* Tierkarten - Mögliche Ergebnisse */
-
+/* Tierkarten - Mögliche Ergebnisse
 .tierkarten {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -171,15 +184,14 @@ main section {
 
 .bild {
     border-radius: 100px;
-}
+} */
 
 /* Wichtiger Hinweis */
-
 .wichtiger-hinweis {
     background-color: #ffffff;
-    border-left: 5px solid #3f6654;
+    border-left: 8px solid #a84b43;
     padding: 20px;
-    margin-top: 30px;
+    margin-top: 80px;
     border-radius: 5px;
 }
 
@@ -210,6 +222,21 @@ main section {
     .quiz {
         padding: 20px;
     }
+
+    .ergebnis-inhalt {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    #ergebnis-bild {
+        width: 100%;
+        max-width: 250px;
+    }
+
+    #ergebnis-titel,
+    #ergebnis-text {
+        text-align: center;
+    }
 }
 
 
@@ -235,5 +262,14 @@ main section {
 
     .quiz {
         padding: 25px;
+    }
+
+    #ergebnis-bild {
+        width: 180px;
+        height: 180px;
+    }
+
+    .ergebnis-inhalt {
+        gap: 20px;
     }
 }

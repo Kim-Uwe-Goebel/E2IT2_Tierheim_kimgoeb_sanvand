@@ -43,7 +43,7 @@
         <div class="quiz">
             <h2>Dein Haustier-Quiz</h2>
             <p>Beantworte die folgenden Fragen.</p>
-            <form>
+            <form id="quiz-form">
                 <div class="quiz-fragen">
                     <!-- Frage 1: Zeit -->
                     <div class="feld">
@@ -99,57 +99,23 @@
                     <button type="submit">Ergebnis anzeigen</button>
                 </div>
             </form>
+            <!-- Quiz-Ergebnis -->
+            <div id="quiz-ergebnis" hidden>
+                <h3 class="ergebnis-ueberschrift">
+                    Dein persönliches Ergebnis
+                </h3>
+                <div class="ergebnis-inhalt">
+                    <img id="ergebnis-bild" alt="" hidden>
+                    <div class="ergebnis-beschreibung">
+                        <h3 id="ergebnis-titel"></h3>
+                        <p id="ergebnis-text"></p>
+                    </div>
+                </div>
+            </div>
         </div>
-
-
-
-
-        <!-- <section class="fragebogen">
-
-            <h2>Tierberater</h2>
-
-            <details>
-                <summary>Ich habe täglich mehrere Stunden Zeit für mein Haustier.</summary>
-                <p>
-                    Dann könnte ein Hund eine gute Wahl für dich sein.
-                    Hunde benötigen viel Aufmerksamkeit, Bewegung und Beschäftigung.
-                </p>
-            </details>
-
-            <details>
-                <summary>Ich wünsche mir ein eher selbstständiges Tier.</summary>
-                <p>
-                    Katzen sind oft unabhängiger als Hunde und können sich zeitweise selbst beschäftigen.
-                </p>
-            </details>
-
-            <details>
-                <summary>Ich habe nur begrenzt Platz zur Verfügung.</summary>
-                <p>
-                    Für kleinere Wohnungen können Vögel eine geeignete Möglichkeit sein,
-                    sofern ihre Bedürfnisse erfüllt werden.
-                </p>
-            </details>
-
-            <details>
-                <summary>Ich möchte viel mit meinem Tier spielen und aktiv sein.</summary>
-                <p>
-                    Hunde freuen sich über Spaziergänge, Training und gemeinsame Aktivitäten.
-                </p>
-            </details>
-
-            <details>
-                <summary>Ich suche eher einen ruhigen Begleiter.</summary>
-                <p>
-                    Katzen verbringen gerne Zeit mit ihren Menschen, genießen aber auch ihre Ruhephasen.
-                </p>
-            </details>
-
-        </section>
         <br>
-        <hr>-->
-        <br>
-        <section>
+
+        <!-- <section>
 
             <h2>Mögliche Ergebnisse</h2>
 
@@ -190,7 +156,7 @@
 
             </div>
 
-        </section>
+        </section> -->
 
         <section class="wichtiger-hinweis">
 
@@ -217,6 +183,8 @@
     <footer>
         <p>2026 Tierheim Sankim | Datenschutz | Impressum</p>
     </footer>
+
+    <script src="quiz.js"></script>
 </body>
 
 </html>

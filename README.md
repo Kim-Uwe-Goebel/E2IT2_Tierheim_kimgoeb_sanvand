@@ -172,6 +172,46 @@ BSp.: (CSS)
 ```
 translateY: Bewegt das Element entlang der Y-Achse. Negative Werte verschieben nach oben, positive Werte nach unten.
 
+### 6. JavaScript
+Auf unserer Seite "Welches Tier passt zu mir?" verwenden wir JavaScript für die Auswertung des Haustier-Quizzes.
+Damit werden die Antworten automatisch ausgewertet um das passende Tier anzuzeigen.
+Hierfür haben wir ein Punktesystem erstellt und je nach Antwort bekommmt jedes Tier Punkte dazu oder abgezogen.
+Das Tier mit den meisten Punkten wird dann mit einem Bschreibungstext und einem passenden Bild angezeigt
+
+ --- JavaScript in HTML einbinden ---
+Der javaScript Code ist in einer seperaten Datei ("quiz.js") und wird dann am Ende der Datei vor dem </body>-Tag eingebunden.
+
+Bsp.:
+```html
+<script src="quiz.js"></script>
+```
+Die Datei wird erst am Ende eingebunden, damit die benötigten HTML-Elemente bereits geladen wurden,
+bevor der JavaScript-Code ausgeführt wird.
+
+Hier noch ein paar weitere Befehle erklärt:
+1. document.getElementByID() -> JavaScript greift auf ein bestimmtes HTML-Element mit passender ID zu
+2. addEentListener() -> JavaScript wartet dadurch auf ein bestimmtes Ereignis um dann erst den folgenden Code auszuführen
+3. event.preventDefault() -> Damit verhindern wir, dass die Seite beim Absenden des Formulars neu geladen wird
+4. let und .value -> Mit let kann eine Variable erstellt und mit .value der Wert eines Formularfeldes ausgelesen und zugwiesen werden
+5. if, else if und else -> Damit werden Bedingungen überprüft und der dazugehörige Code ausgeführt
+6. Operatoren += und -= -> addiert und subtrahiert einen Wert zu einem bisherigen Wert einer Variable
+7. Math.max() -> Damit kann der größte Wert aus mehreren Zahlen ermittelt werden
+8. vergleichsoperatoren und logische Operatoren:
+    - === : Werte und Datentypen stimmen exakt überein
+    - !== : Werte oder Datentypen stimmen nicht überein
+    - > : größer als
+    - && : und (mehrere Bedingungen verknüpfen)
+9. textContent -> Dadurch kann der Text eines HTML-Elements verändert werden
+10. hidden -> Hiermit kann ein Element zunächst ausgeblendet werden
+
+--- Zusammenfassung ---
+Durch die Verwendung von JavaScript konnten wir auf unserer Webseite ein interaktives Quiz erstellen.
+Der Anwender beanwortet 4 Fragen mit vordefinierten Antwortmöglichkeiten. 
+Die Antworten werden ausgelesen und anhand eines selbst erstellten Punktesystems ausgewertet.
+Dann wird abhängig vom Punktestand ein individueller Titel, ein Beschreibungstext und ein passendes Bild angezeigt.
+Die Gestaltung der Ergebnisbox ist über css. Durch Flexbox werden Bild und Text nebeneinander angeordnet.
+Auf kleineren Bildschirmen werden diese durch Media Queries untereinander dargestellt.
+
 ## erledigt am 30.09.2026:
 - Startseite ausgefüllt, Bilder und Links hinzugefügt
 - Auf allen Unterseiten den "zurück" Button hinzugefügt und die Seitenbeschreibungen ergänzt
@@ -321,5 +361,5 @@ Sanne:
 - Style grundlegend verbessert
 - Karte verbessert
 - Tabelle und Formular auf Interesse-Seite hinzugefügt
-
-Idee für Tierberater-Quiz: 
+- haustier-Quiz mit JavaScript erstellt
+- Readme ergänzt
