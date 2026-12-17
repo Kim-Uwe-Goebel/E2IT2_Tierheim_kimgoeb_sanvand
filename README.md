@@ -212,6 +212,22 @@ Dann wird abhängig vom Punktestand ein individueller Titel, ein Beschreibungste
 Die Gestaltung der Ergebnisbox ist über css. Durch Flexbox werden Bild und Text nebeneinander angeordnet.
 Auf kleineren Bildschirmen werden diese durch Media Queries untereinander dargestellt.
 
+Ablauf:
+                1. Benutzer beantwortet die Fragen
+                        (HTML-Formular)
+                2. Benutzer klickt auf "Ergebnis anzeigen"
+                        (add.Eventlistener())
+                3. Antworten werden ausgelesen
+                        (getElementsByID() und .value)
+                4. Punkte werden vergeben
+                        (if, else if, += und -=)
+                5. Höchster Punktestand wird ermittelt
+                        (Math.max())
+                6. Passendes Ergebnis wird eingefügt
+                        (textContent, .src und .alt)
+                7. Ergebnisbox wird sichtbar 
+                        (.hidden = false)
+
 ## erledigt am 30.09.2026:
 - Startseite ausgefüllt, Bilder und Links hinzugefügt
 - Auf allen Unterseiten den "zurück" Button hinzugefügt und die Seitenbeschreibungen ergänzt
