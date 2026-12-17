@@ -189,20 +189,18 @@ Die Datei wird erst am Ende eingebunden, damit die benötigten HTML-Elemente ber
 bevor der JavaScript-Code ausgeführt wird.
 
 Hier noch ein paar weitere Befehle erklärt:
-1. document.getElementByID() -> JavaScript greift auf ein bestimmtes HTML-Element mit passender ID zu
-2. addEentListener() -> JavaScript wartet dadurch auf ein bestimmtes Ereignis um dann erst den folgenden Code auszuführen
-3. event.preventDefault() -> Damit verhindern wir, dass die Seite beim Absenden des Formulars neu geladen wird
-4. let und .value -> Mit let kann eine Variable erstellt und mit .value der Wert eines Formularfeldes ausgelesen und zugwiesen werden
-5. if, else if und else -> Damit werden Bedingungen überprüft und der dazugehörige Code ausgeführt
-6. Operatoren += und -= -> addiert und subtrahiert einen Wert zu einem bisherigen Wert einer Variable
-7. Math.max() -> Damit kann der größte Wert aus mehreren Zahlen ermittelt werden
-8. vergleichsoperatoren und logische Operatoren:
+1. function -> Erstellt Funktion
+2. let und .value -> Mit let kann eine Variable erstellt und mit .value der Wert eines Formularfeldes ausgelesen und zugwiesen werden
+3. if, else if und else -> Damit werden Bedingungen überprüft und der dazugehörige Code ausgeführt
+4. Operatoren += und -= -> addiert und subtrahiert einen Wert zu einem bisherigen Wert einer Variable
+5. Math.max() -> Damit kann der größte Wert aus mehreren Zahlen ermittelt werden
+6. vergleichsoperatoren und logische Operatoren:
     - === : Werte und Datentypen stimmen exakt überein
     - !== : Werte oder Datentypen stimmen nicht überein
     - > : größer als
     - && : und (mehrere Bedingungen verknüpfen)
-9. textContent -> Dadurch kann der Text eines HTML-Elements verändert werden
-10. hidden -> Hiermit kann ein Element zunächst ausgeblendet werden
+7. textContent -> Dadurch kann der Text eines HTML-Elements verändert werden
+8. hidden -> Hiermit kann ein Element zunächst ausgeblendet werden
 
 --- Zusammenfassung ---
 Durch die Verwendung von JavaScript konnten wir auf unserer Webseite ein interaktives Quiz erstellen.

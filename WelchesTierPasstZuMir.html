@@ -43,62 +43,62 @@
         <div class="quiz">
             <h2>Dein Haustier-Quiz</h2>
             <p>Beantworte die folgenden Fragen.</p>
-            <form id="quiz-form">
-                <div class="quiz-fragen">
-                    <!-- Frage 1: Zeit -->
-                    <div class="feld">
-                        <label for="quiz-zeit">
-                            Wie viel Zeit hast du täglich für dein Tier?
-                        </label>
-                        <select id="quiz-zeit" name="zeit" required>
-                            <option value="" disabled selected>Bitte auswählen</option>
-                            <option value="wenig">1 bis 2 Stunden</option>
-                            <option value="mittel">2 bis 5 Stunden</option>
-                            <option value="viel">Mehr als 5 Stunden</option>
-                        </select>
-                    </div>
-                    <!-- Frage 2: Wohnsituation -->
-                    <div class="feld">
-                        <label for="quiz-wohnen">
-                            Wie ist deine Wohnsituation?
-                        </label>
-                        <select id="quiz-wohnen" name="wohnen" required>
-                            <option value="" disabled selected>Bitte auswählen</option>
-                            <option value="klein">Kleine Wohnung</option>
-                            <option value="gross">Große Wohnung</option>
-                            <option value="haus">Haus mit Garten</option>
-                        </select>
-                    </div>
-                    <!-- Frage 3: Aktivität -->
-                    <div class="feld">
-                        <label for="quiz-aktivitaet">
-                            Wie aktiv bist du in deinem Alltag?
-                        </label>
-                        <select id="quiz-aktivitaet" name="aktivitaet" required>
-                            <option value="" disabled selected>Bitte auswählen</option>
-                            <option value="ruhig">Eher ruhig</option>
-                            <option value="mittel">Mäßig aktiv</option>
-                            <option value="aktiv">Sehr aktiv</option>
-                        </select>
-                    </div>
-                    <!-- Frage 4: Erwartungen -->
-                    <div class="feld">
-                        <label for="quiz-erwartung">
-                            Was wünschst du dir von deinem Haustier?
-                        </label>
-                        <select id="quiz-erwartung" name="erwartung" required>
-                            <option value="" disabled selected>Bitte auswählen</option>
-                            <option value="aktivitaeten">Gemeinsame Aktivitäten</option>
-                            <option value="gesellschaft">Gesellschaft und Nähe</option>
-                            <option value="beobachten">Beobachten und Beschäftigen</option>
-                        </select>
-                    </div>
+
+            <div class="quiz-fragen">
+                <!-- Frage 1: Zeit -->
+                <div class="feld">
+                    <label for="quiz-zeit">
+                        Wie viel Zeit hast du täglich für dein Tier?
+                    </label>
+                    <select id="quiz-zeit" name="zeit" required>
+                        <option value="" disabled selected>Bitte auswählen</option>
+                        <option value="wenig">1 bis 2 Stunden</option>
+                        <option value="mittel">2 bis 5 Stunden</option>
+                        <option value="viel">Mehr als 5 Stunden</option>
+                    </select>
                 </div>
-                <!-- Ergebnisbutton -->
-                <div class="quiz-buttons">
-                    <button type="submit">Ergebnis anzeigen</button>
+                <!-- Frage 2: Wohnsituation -->
+                <div class="feld">
+                    <label for="quiz-wohnen">
+                        Wie ist deine Wohnsituation?
+                    </label>
+                    <select id="quiz-wohnen" name="wohnen" required>
+                        <option value="" disabled selected>Bitte auswählen</option>
+                        <option value="klein">Kleine Wohnung</option>
+                        <option value="gross">Große Wohnung</option>
+                        <option value="haus">Haus mit Garten</option>
+                    </select>
                 </div>
-            </form>
+                <!-- Frage 3: Aktivität -->
+                <div class="feld">
+                    <label for="quiz-aktivitaet">
+                        Wie aktiv bist du in deinem Alltag?
+                    </label>
+                    <select id="quiz-aktivitaet" name="aktivitaet" required>
+                        <option value="" disabled selected>Bitte auswählen</option>
+                        <option value="ruhig">Eher ruhig</option>
+                        <option value="mittel">Mäßig aktiv</option>
+                        <option value="aktiv">Sehr aktiv</option>
+                    </select>
+                </div>
+                <!-- Frage 4: Erwartungen -->
+                <div class="feld">
+                    <label for="quiz-erwartung">
+                        Was wünschst du dir von deinem Haustier?
+                    </label>
+                    <select id="quiz-erwartung" name="erwartung" required>
+                        <option value="" disabled selected>Bitte auswählen</option>
+                        <option value="aktivitaeten">Gemeinsame Aktivitäten</option>
+                        <option value="gesellschaft">Gesellschaft und Nähe</option>
+                        <option value="beobachten">Beobachten und Beschäftigen</option>
+                    </select>
+                </div>
+            </div>
+            <!-- Ergebnisbutton -->
+            <div class="quiz-buttons">
+                <button onclick="auswertung()">Ergebnis anzeigen</button>
+            </div>
+
             <!-- Quiz-Ergebnis -->
             <div id="quiz-ergebnis" hidden>
                 <h3 class="ergebnis-ueberschrift">
@@ -114,50 +114,6 @@
             </div>
         </div>
         <br>
-
-        <!-- <section>
-
-            <h2>Mögliche Ergebnisse</h2>
-
-            <div class="tierkarten">
-
-                <article class="tierkarte">
-                    <div class="bild">
-                        <img src="images/Goldi.jpg" alt="Golden Retriever">
-                    </div>
-                    <h3>Hund</h3>
-                    <p>
-                        Du hast viel Zeit, bist gerne aktiv und möchtest
-                        eine enge Bindung zu deinem Haustier aufbauen.
-                    </p>
-                </article>
-
-                <article class="tierkarte">
-                    <div class="bild">
-                        <img src="images/Katzi.jpg" alt="Katze">
-                    </div>
-                    <h3>Katze</h3>
-                    <p>
-                        Du suchst einen treuen Begleiter,
-                        der sowohl Gesellschaft als auch Freiraum schätzt.
-                    </p>
-                </article>
-
-                <article class="tierkarte">
-                    <div class="bild">
-                        <img src="images/Vogeli.jpg" alt="Vogel">
-                    </div>
-                    <h3>Vogel</h3>
-                    <p>
-                        Du verfügst über weniger Platz und möchtest
-                        dennoch einem Tier ein schönes Zuhause bieten.
-                    </p>
-                </article>
-
-            </div>
-
-        </section> -->
-
         <section class="wichtiger-hinweis">
 
             <p class="unter-ueberschrift">Wichtiger Hinweis</p>

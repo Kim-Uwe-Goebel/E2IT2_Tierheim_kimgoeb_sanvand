@@ -1,7 +1,5 @@
-// Holt sich die Umfrage über die id "quiz-form", wartet auf Event "submit" (Button) um dann auszuführen
-document.getElementById("quiz-form").addEventListener("submit", function (event) {
-    event.preventDefault();  // Verhindert Neuladen der Seite
-
+// Erstellt Funktion "auswertung, welche dann in HTML aufgerufen wird"
+function auswertung() {
     // Wandelt die jeweiligen Eingaben in Variablen um
     let zeit = document.getElementById("quiz-zeit").value;
     let wohnen = document.getElementById("quiz-wohnen").value;
@@ -141,4 +139,4 @@ document.getElementById("quiz-form").addEventListener("submit", function (event)
 
     // Ergebnis sichtbar machen mit zugehöriger id, das "hidden" in html umkehren
     document.getElementById("quiz-ergebnis").hidden = false;
-});
+}
