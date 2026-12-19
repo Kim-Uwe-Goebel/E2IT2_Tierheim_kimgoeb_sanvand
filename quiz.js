@@ -1,4 +1,4 @@
-// Erstellt Funktion "auswertung, welche dann in HTML aufgerufen wird"
+// Erstellt Funktion "auswertung", welche dann in HTML aufgerufen wird
 function auswertung() {
     // Wandelt die jeweiligen Eingaben in Variablen um
     let zeit = document.getElementById("quiz-zeit").value;

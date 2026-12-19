@@ -134,7 +134,7 @@ Elementen mit einem niedrigeren Wert angezeigt wird.
 Bsp.: (CSS)
 ```css
 .box-1{
-    position: absolute;
+   position: absolute;
     z-index: 1;
 }
 
@@ -189,18 +189,19 @@ Die Datei wird erst am Ende eingebunden, damit die benötigten HTML-Elemente ber
 bevor der JavaScript-Code ausgeführt wird.
 
 Hier noch ein paar weitere Befehle erklärt:
-1. function -> Erstellt Funktion
-2. let und .value -> Mit let kann eine Variable erstellt und mit .value der Wert eines Formularfeldes ausgelesen und zugwiesen werden
-3. if, else if und else -> Damit werden Bedingungen überprüft und der dazugehörige Code ausgeführt
-4. Operatoren += und -= -> addiert und subtrahiert einen Wert zu einem bisherigen Wert einer Variable
-5. Math.max() -> Damit kann der größte Wert aus mehreren Zahlen ermittelt werden
-6. vergleichsoperatoren und logische Operatoren:
+1. onclick -> Durch amklicken des Buttons wird das nach dem "=" ausgeführt
+2. function -> Erstellt Funktion
+3. let und .value -> Mit let kann eine Variable erstellt und mit .value der Wert eines Formularfeldes ausgelesen und zugwiesen werden
+4. if, else if und else -> Damit werden Bedingungen überprüft und der dazugehörige Code ausgeführt
+5. Operatoren += und -= -> addiert und subtrahiert einen Wert zu einem bisherigen Wert einer Variable
+6. Math.max() -> Damit kann der größte Wert aus mehreren Zahlen ermittelt werden
+7. vergleichsoperatoren und logische Operatoren:
     - === : Werte und Datentypen stimmen exakt überein
     - !== : Werte oder Datentypen stimmen nicht überein
     - > : größer als
     - && : und (mehrere Bedingungen verknüpfen)
-7. textContent -> Dadurch kann der Text eines HTML-Elements verändert werden
-8. hidden -> Hiermit kann ein Element zunächst ausgeblendet werden
+8. textContent -> Dadurch kann der Text eines HTML-Elements verändert werden
+9. hidden -> Hiermit kann ein Element zunächst ausgeblendet werden
 
 --- Zusammenfassung ---
 Durch die Verwendung von JavaScript konnten wir auf unserer Webseite ein interaktives Quiz erstellen.
@@ -214,16 +215,18 @@ Ablauf:
                 1. Benutzer beantwortet die Fragen
                         (HTML-Formular)
                 2. Benutzer klickt auf "Ergebnis anzeigen"
-                        (add.Eventlistener())
-                3. Antworten werden ausgelesen
+                        (onclick = "auswertung()")
+                3. Funktion wird ausgelesen
+                        (auswertung() -> function auswertung())
+                4. Antworten werden ausgelesen
                         (getElementsByID() und .value)
-                4. Punkte werden vergeben
+                5. Punkte werden vergeben
                         (if, else if, += und -=)
-                5. Höchster Punktestand wird ermittelt
+                6. Höchster Punktestand wird ermittelt
                         (Math.max())
-                6. Passendes Ergebnis wird eingefügt
+                7. Passendes Ergebnis wird eingefügt
                         (textContent, .src und .alt)
-                7. Ergebnisbox wird sichtbar 
+                8. Ergebnisbox wird sichtbar 
                         (.hidden = false)
 
 ## erledigt am 30.09.2026:
