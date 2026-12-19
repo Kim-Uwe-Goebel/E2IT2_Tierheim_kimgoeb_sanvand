@@ -1,5 +1,5 @@
 # E2IT2_Tierheim_kimgoeb_sanvand
-Repository für das Webentwicklung Projekt.
+Repository für das Webentwicklungsprojekt.
 
 ## Inhalt unserer Website
 Unsere Idee ist eine fiktive Tierheim-Website, auf der Tiere vorgestellt werden und Interessenten über ein Formular Kontakt aufnehmen können.
@@ -11,7 +11,7 @@ Außerdem soll sie auch viele Informationen zu Tierhaltung enthalten und über R
 - "Welches Tier passt zu mir?" mit einem interaktiven Matching-System
 - "Interesse" mit der Tiervorstellung und einem Formular zur Kontaktaufnahme
 - "Tierschutz und Qualzucht" mit wichtigen Informationen
-- "Spenden für Tierheime in der Nähe"  mit einem Spendenformular mit Auswhlfeldern
+- "Spenden für Tierheime in der Nähe"  mit einem Spendenformular mit Auswahlfeldern
 
 ## Aufteilung der Seiten
 - Startseite: Kim & Sanne
@@ -24,24 +24,24 @@ Außerdem soll sie auch viele Informationen zu Tierhaltung enthalten und über R
 ## Geplante Features/Brainstorming zu Beginn
 - Grundstruktur Hauptseite
 - Erste Tiere anlegen
-- Ideen für die Gestaltung Sammeln
+- Ideen für die Gestaltung sammeln
 
-## Nicht im unterricht behandelte Themen:
+## Nicht im Unterricht behandelte Themen:
 ### 1. Button: 
-Ein Button ist ein feld auf unseren Seiten, der einen Link oder ähnliches Öffnet. 
+Ein Button ist ein Feld auf unseren Seiten, der einen Link oder Ähnliches öffnet. 
 Mit Hilfe von ihm wollen wir unsere Links etwas schöner darstellen und das Kontaktformular 
-zugänglicher machen. Die "welches Tier passt zu mir" seite soll auch auswählbare optionen 
+zugänglicher machen. Die "welches Tier passt zu mir" Seite soll auch auswählbare Optionen 
 bekommen die man über den Button auswählt.
 
 Funktionieren tut er wie folgt: 
-Man gibt auf einer .html seite das Wort "Button" ein und drückt Enter. Daraufhin erscheint: 
+Man gibt in einer HTML-Datei das Wort "Button" ein und drückt Enter. Daraufhin erscheint: 
 
 ```<button></button>```
 
 Zwischen dem ersten n von "Button" und >, muss nun ein type gewählt werden. 
-Es gibt 3 möglichkeiten die nun gewählt werden können:
+Es gibt 3 Möglichkeiten die nun gewählt werden können:
 
-button - keine vordefinierte funktion, reine Klickfläche
+button - keine vordefinierte Funktion, reine Klickfläche
 reset - setzt alle Felder der Seite wieder auf den Startwert
 submit - sendet die eingegebenen Daten an eine selbstwählbare Zieladresse
 -> da wir "submit" sicherlich für unser Kontaktformular verwenden werden 
@@ -82,7 +82,7 @@ Bsp.:
 Inhalt, der ein- und ausgeblendet werden soll.
 
 Wenn bei der ```<details>``` funktion noch ein "open" eingebaut wird: ```<details open>``` -ist der
-ein- bzw ausblendbare teil beim betreten der Seite automatisch geöffnet. 
+ein- bzw ausblendbare Teil beim betreten der Seite automatisch geöffnet. 
 
 ### 3. position: relative und position: absolute:
 Diese CSS-Eigenschaften werden verwendet, um Elemente gezielt auf einer Webseite zu positionieren. 
@@ -100,7 +100,7 @@ Bsp.: (CSS)
 ```
 - Das Element wird dabei 20 Pixel nach rechts verschoben, bleibt aber weiterhin Teil des normalen Seitenlayouts.
 
-position: absolute positionieret ein Element unabhängig vom normalen Seitenaufbau.
+position: absolute positioniert ein Element unabhängig vom normalen Seitenaufbau.
 Die Position wird dabei anhand des nächsten übergeordneten Elements bestimmt, 
 das position: "relative", "absolute" oder "fixed" besitzt. 
 
@@ -118,12 +118,12 @@ Bsp: (CSS)
 ```
 
 - In diesem Beispiel dient ".container" als Bezugspunkt. 
-Das Element ".box" wird 10 Pixel vom oberen und 10 Pixel vom rehcten Rand des Containers entfernt positioniert. 
+Das Element ".box" wird 10 Pixel vom oberen und 10 Pixel vom rechten Rand des Containers entfernt positioniert. 
 
 Oft werden "position: relative" und "position: absolute" gemeinsam verwendet. 
 Das übergeordnete Element erhält "position: relative", 
 damit sich das untergeordnete Element mit "position: absolute" innerhalb dieses Bereichs positionieren kann. 
-Dadurch lassen sich beispeilsweise Buttons, Icons, Texte oder Bilder an einer ganz bestimmten Stelle platzieren. 
+Dadurch lassen sich beispielsweise Buttons, Icons, Texte oder Bilder an einer ganz bestimmten Stelle platzieren. 
 
 ### 4. z-index:
 Die CSS-Eigenschaft z-index legt fest, in welcher Reihenfolge Elemente übereinander dargestellt werden. 
@@ -139,26 +139,26 @@ Bsp.: (CSS)
 }
 
 .box-2{
-    position: absoulte;
+    position: absolute;
     z-index: 2; 
 }
 ```
 
 In diesem Beispiel überlagern sich die beiden Elemente. 
-Da ".box-2" einen höheren z-index besitzt als ".box-1", wird ".box-2"vor ".box-1" dargestellt.
+Da ".box-2" einen höheren z-index besitzt als ".box-1", wird ".box-2" vor ".box-1" dargestellt.
 
 Die Eigenschaft z-index funktioniert nur bei Elementen, die eine Positionierung besitzen, beispielsweise durch 
 position: relative, position: absolute, position: fixed oder position: sticky.
 
 z-index wird häufig verwendet, um Menüs, Bilder, Texte, Buttons oder andere Elemente
 gezielt im Vordergrund oder Hintergrund anzuzeigen. 
-Wir haben es verwendet um eine Anfahrst-Karte zu designen. 
+Wir haben es verwendet um eine Anfahrtskarte zu designen. 
 Dadurch kann die Darstellung einer Webseite übersichtlicher und benutzerfreundlicher gestaltet werden.
 
 ### 5. transition und transform:
-Mit der Eigenschaft transition lassen sich Änderungen von css-Werten über einen bestimmten Zeitraum weich animieren.
+Mit der Eigenschaft transition lassen sich Änderungen von CSS-Werten über einen bestimmten Zeitraum weich animieren.
 Transition legt also fest, wie lange und mit welcher Beschleunigung die Veränderung sichtbar wird,
-während transform besimmt, wie ein Element verändert wird.
+während transform bestimmt, wie ein Element verändert wird.
 
 BSp.: (CSS)
 ```css
@@ -176,10 +176,10 @@ translateY: Bewegt das Element entlang der Y-Achse. Negative Werte verschieben n
 Auf unserer Seite "Welches Tier passt zu mir?" verwenden wir JavaScript für die Auswertung des Haustier-Quizzes.
 Damit werden die Antworten automatisch ausgewertet um das passende Tier anzuzeigen.
 Hierfür haben wir ein Punktesystem erstellt und je nach Antwort bekommmt jedes Tier Punkte dazu oder abgezogen.
-Das Tier mit den meisten Punkten wird dann mit einem Bschreibungstext und einem passenden Bild angezeigt
+Das Tier mit den meisten Punkten wird dann mit einem Beschreibungstext und einem passenden Bild angezeigt
 
  --- JavaScript in HTML einbinden ---
-Der javaScript Code ist in einer seperaten Datei ("quiz.js") und wird dann am Ende der Datei vor dem </body>-Tag eingebunden.
+Der JavaScript-Code ist in einer separaten Datei ("quiz.js") und wird dann am Ende der Datei vor dem </body>-Tag eingebunden.
 
 Bsp.:
 ```html
@@ -189,13 +189,13 @@ Die Datei wird erst am Ende eingebunden, damit die benötigten HTML-Elemente ber
 bevor der JavaScript-Code ausgeführt wird.
 
 Hier noch ein paar weitere Befehle erklärt:
-1. onclick -> Durch amklicken des Buttons wird das nach dem "=" ausgeführt
+1. onclick -> Durch Anklicken des Buttons wird das nach dem "=" ausgeführt
 2. function -> Erstellt Funktion
-3. let und .value -> Mit let kann eine Variable erstellt und mit .value der Wert eines Formularfeldes ausgelesen und zugwiesen werden
+3. let und .value -> Mit let kann eine Variable erstellt und mit .value der Wert eines Formularfeldes ausgelesen und zugewiesen werden
 4. if, else if und else -> Damit werden Bedingungen überprüft und der dazugehörige Code ausgeführt
 5. Operatoren += und -= -> addiert und subtrahiert einen Wert zu einem bisherigen Wert einer Variable
 6. Math.max() -> Damit kann der größte Wert aus mehreren Zahlen ermittelt werden
-7. vergleichsoperatoren und logische Operatoren:
+7. Vergleichsoperatoren und logische Operatoren:
     - === : Werte und Datentypen stimmen exakt überein
     - !== : Werte oder Datentypen stimmen nicht überein
     - > : größer als
@@ -205,10 +205,10 @@ Hier noch ein paar weitere Befehle erklärt:
 
 --- Zusammenfassung ---
 Durch die Verwendung von JavaScript konnten wir auf unserer Webseite ein interaktives Quiz erstellen.
-Der Anwender beanwortet 4 Fragen mit vordefinierten Antwortmöglichkeiten. 
+Der Anwender beantwortet 4 Fragen mit vordefinierten Antwortmöglichkeiten. 
 Die Antworten werden ausgelesen und anhand eines selbst erstellten Punktesystems ausgewertet.
 Dann wird abhängig vom Punktestand ein individueller Titel, ein Beschreibungstext und ein passendes Bild angezeigt.
-Die Gestaltung der Ergebnisbox ist über css. Durch Flexbox werden Bild und Text nebeneinander angeordnet.
+Die Gestaltung der Ergebnisbox ist über CSS. Durch Flexbox werden Bild und Text nebeneinander angeordnet.
 Auf kleineren Bildschirmen werden diese durch Media Queries untereinander dargestellt.
 
 Ablauf:
@@ -216,10 +216,10 @@ Ablauf:
                         (HTML-Formular)
                 2. Benutzer klickt auf "Ergebnis anzeigen"
                         (onclick = "auswertung()")
-                3. Funktion wird ausgelesen
+                3. Funktion wird aufgerufen und ausgeführt
                         (auswertung() -> function auswertung())
                 4. Antworten werden ausgelesen
-                        (getElementsByID() und .value)
+                        (getElementByID() und .value)
                 5. Punkte werden vergeben
                         (if, else if, += und -=)
                 6. Höchster Punktestand wird ermittelt
@@ -234,11 +234,12 @@ Ablauf:
 - Auf allen Unterseiten den "zurück" Button hinzugefügt und die Seitenbeschreibungen ergänzt
 
 ## Woche 2: 05.10 - 11.10.2026
+(Sanne krank)
 
 Kim: 
 - Hauptseite mit CSS überarbeiten
     - Farbe
-    - Allgemeine überarbeitung für bessere Anschaulichkeit
+    - Allgemeine Überarbeitung für bessere Anschaulichkeit
 
 - unsere Tiere -> Bilder und Beschreibungen angefügt
     - Katzen
@@ -246,17 +247,18 @@ Kim:
     - Vögel
     - "Unsere Tiere" mit CSS überarbeitet
     
-- Button beschreibung im README.md + einbau auf der index seite
+- Button-Beschreibung im README.md + einbau auf der index seite
     - Kontaktformular 
     - Spenden für Tierheime in deiner Nähe
     - Interessantes
 
 ## Woche 3: 12.10. - 18.10.2026
+(Sanne krank)
 
 Kim: 
 - CSS link und Button designs erstellt
 - Hauptseite und unsere Tiere mit dem neu gelernten überarbeitet
-- CSS seite Farben überarbeitet 
+- CSS Seite Farben überarbeitet 
 - Beschreibungs- und Namenstext überarbeitet
 - Rand auf allen seiten eingefügt
 - Links überarbeitet
@@ -298,7 +300,7 @@ gemeinsam:
 - Karte hinzugefügt auf Startseite
 - Grid mit Öffnungszeiten und Karte gemacht
 - README ```<details>``` und ```<summary>```, "position: relative und position: absolute" und "z-index" hinzugefügt.
-- README Codeblöcke für codebeispiele ergänzt 
+- README Codeblöcke für Codebeispiele ergänzt 
 
 Kim:
 - Grid auf Unsere Tiere hinzugefügt
@@ -310,7 +312,7 @@ Sanne:
 
 gemeinsam: 
 - Flexbox bei "nav" hinzugefügt
-- Kleine anpassungen in der Style.css
+- Kleine Anpassungen in der Style.css
 - README angepasst
 
 Kim:
@@ -322,13 +324,13 @@ Sanne:
 ## Woche 8: 16.11. - 22.11.2026
 
 gemeinsam:
-- Responsives design auf Index eingebaut
-- Karte Responsive gemacht (Tablet + Phone)
+- Responsives Design auf Index eingebaut
+- Karte responsiv gemacht (Tablet + Phone)
 
 Kim:
 - Welches Tier passt zu mir erstellt + CSS + Responsives Design
 - Responsives Design auf Unsere Tiere eingebaut
-- Kleine änderungen am UnsereTiere.css code
+- Kleine Änderungen am UnsereTiere.css code
 - Ansichten überarbeitet
 
 Sanne:
@@ -351,7 +353,7 @@ gemeinsam:
 - Barrierefreiheit verbessert
 - Responsives Design überarbeitet
 - Formular auf Spenden.html zugänglicher gemacht
-- Allgemeine überarbeitungen
+- Allgemeine Überarbeitungen
 - Farben geändert
 
 ## Woche 11: 07.12. - 13.12.2026
@@ -359,7 +361,7 @@ gemeinsam:
 Kim:
 - Positionen (fixed) hinzugefügt
 - Positionen (absolute) überarbeitet (Karte auf der Index seite) 
-- Logo auf der startseite hinzufgefügt 
+- Logo auf der Startseite hinzufgefügt 
 - README ergänzt
 
 Sanne:
@@ -370,6 +372,7 @@ Sanne:
 - Farbliche Anpassungen
 
 ## Woche 12: 14.12. - 20.12.2026
+(Kim krank)
 
 Kim:
 - Bug mit Startseite-Button gefixt
@@ -378,5 +381,6 @@ Sanne:
 - Style grundlegend verbessert
 - Karte verbessert
 - Tabelle und Formular auf Interesse-Seite hinzugefügt
-- haustier-Quiz mit JavaScript erstellt
+- Haustier-Quiz mit JavaScript erstellt
 - Readme ergänzt
+- Abschließende Überarbeitung

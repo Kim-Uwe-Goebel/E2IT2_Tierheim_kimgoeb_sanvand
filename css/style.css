@@ -559,6 +559,10 @@ li:nth-child(odd) {
     nav {
         position: unset;
     }
+
+    .knopf {
+        margin-top: 20px;
+    }
 }
 
 /* Tablet */

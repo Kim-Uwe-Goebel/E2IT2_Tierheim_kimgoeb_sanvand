@@ -6,6 +6,13 @@ function auswertung() {
     let aktivitaet = document.getElementById("quiz-aktivitaet").value;
     let erwartung = document.getElementById("quiz-erwartung").value;
 
+    if (zeit === "" || wohnen === "" ||
+    aktivitaet === "" || erwartung === "") {
+    document.getElementById("quiz-ergebnis").hidden = true;
+    alert("Bitte beantworte zuerst alle Fragen!");
+    return;
+    }
+
     // Punktestand auf 0 setzen
     let hund = 0;
     let katze = 0;
@@ -93,7 +100,7 @@ function auswertung() {
     let bild = "";
     let bildAlt = "";
 
-    // Ergebnis bestimmmen und Ergebnistext individuell erstellen
+    // Ergebnis bestimmen und Ergebnistext individuell erstellen
     if (hund === maximum && hund > katze && hund > vogel) {
         titel = "Ein Hund könnte zu dir passen!";
         text = "Du bist gerne aktiv und möchtest viel Zeit mit deinem tierischen Begleiter verbringen. Ein Hund könnte gut zu deinem Alltag passen.";
@@ -103,7 +110,7 @@ function auswertung() {
 
     else if (katze === maximum && katze > hund && katze > vogel) {
         titel = "Eine Katze könnte zu dir passen!";
-        text = "Du wünscht dir einen sozialen und zugleich selbstständigen Begleiter. Eine Katze könnte gut zu deinem Alltag passen.";
+        text = "Du wünschst dir einen sozialen und zugleich selbstständigen Begleiter. Eine Katze könnte gut zu deinem Alltag passen.";
         bild = "images/Katzi.jpg";
         bildAlt = "Katze";
     }
@@ -117,7 +124,7 @@ function auswertung() {
 
     else {
         titel = "Mehrere Tierarten könnten zu dir passen!";
-        text = "Deine Antowrten ergeben keine eindeutige Empfehlung. Informiere dich genauer über die Bedürfnisse der verschiedenen Tierarten.";
+        text = "Deine Antworten ergeben keine eindeutige Empfehlung. Informiere dich genauer über die Bedürfnisse der verschiedenen Tierarten.";
     }
 
     // Ergebnis in HTML einbinden mit zugehörigen ids
